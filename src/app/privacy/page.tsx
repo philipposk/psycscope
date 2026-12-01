@@ -58,7 +58,8 @@ export default function PrivacyPage() {
 
         <h2>Contact</h2>
         <p>
-          <a href="mailto:privacy@6x7.gr">privacy@6x7.gr</a>
+          PsycScope is provided by 6x7, CVR 46919505, Denmark, which is responsible for your data.
+          Write to <a href="mailto:privacy@6x7.gr">privacy@6x7.gr</a>.
         </p>
       </div>
     </div>

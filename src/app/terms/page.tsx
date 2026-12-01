@@ -8,7 +8,7 @@ export default function TermsPage() {
           provide medical advice, diagnosis, or treatment. By using this service you agree not
           to rely on it for clinical decisions.
         </p>
-        <p>Operator: 6x7.gr · <a href="mailto:support@6x7.gr">support@6x7.gr</a></p>
+        <p>Operator: 6x7, CVR 46919505, Denmark · <a href="mailto:support@6x7.gr">support@6x7.gr</a></p>
       </div>
     </div>
   );
